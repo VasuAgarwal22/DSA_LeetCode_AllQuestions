@@ -538,6 +538,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [0066-plus-one](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0172-factorial-trailing-zeroes) |
+| [0279-perfect-squares](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0523-continuous-subarray-sum) |
@@ -591,6 +592,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [0104-maximum-depth-of-binary-tree](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0200-number-of-islands) |
+| [0279-perfect-squares](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0841-keys-and-rooms) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -803,6 +805,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0746-min-cost-climbing-stairs) |
 | [1014-best-sightseeing-pair](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1014-best-sightseeing-pair) |
@@ -987,4 +990,12 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
