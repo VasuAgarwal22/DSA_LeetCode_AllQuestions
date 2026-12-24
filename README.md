@@ -548,6 +548,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [1979-find-greatest-common-divisor-of-array](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2396-strictly-palindromic-number](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2409-count-days-spent-together) |
+| [2485-find-the-pivot-integer](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2485-find-the-pivot-integer) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -758,6 +759,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2485-find-the-pivot-integer](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2485-find-the-pivot-integer) |
 | [3903-smallest-stable-index-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3904-smallest-stable-index-ii) |
 ## Enumeration
