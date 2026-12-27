@@ -513,6 +513,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [3499-maximize-active-section-with-trade-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -561,6 +562,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
@@ -786,6 +788,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [2295-replace-elements-in-an-array](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3360-stone-removal-game) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
