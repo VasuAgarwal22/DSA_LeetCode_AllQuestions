@@ -563,6 +563,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [3658-gcd-of-odd-and-even-sums](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3783-mirror-distance-of-an-integer](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3871-count-commas-in-range-ii) |
