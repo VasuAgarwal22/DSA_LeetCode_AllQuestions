@@ -467,6 +467,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1695-maximum-erasure-value](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1695-maximum-erasure-value) |
+| [1920-build-array-from-permutation](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1920-build-array-from-permutation) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -788,6 +789,7 @@ From *21 May 2026* to *21 July 2026*, I will be consistently posting solutions f
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1260-shift-2d-grid) |
+| [1920-build-array-from-permutation](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/1920-build-array-from-permutation) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2295-replace-elements-in-an-array](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/VasuAgarwal22/DSA_LeetCode_AllQuestions/tree/master/3360-stone-removal-game) |
